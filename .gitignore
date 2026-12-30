@@ -1,0 +1,50 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+build/
+dist/
+
+# Environment & Secrets (keep .env.example templates)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+*.pem
+*.key
+
+# Uploaded Invoice Documents (never commit real/uploaded files)
+uploads/
+backend/uploads/
+
+# Logs & Temporary Files
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE & Editor Files
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.classpath
+.factorypath
+.project
+.springBeans
+.sts4-cache
+.apt_generated/
+
+# Keep Maven Wrapper files explicitly
+!backend/mvnw
+!backend/mvnw.cmd
+!backend/.mvn/
+!backend/.mvn/wrapper/
+!backend/.mvn/wrapper/maven-wrapper.properties
